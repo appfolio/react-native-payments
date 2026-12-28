@@ -41,7 +41,7 @@
     "validator": "^13.12.0"
   },
   "devDependencies": {
-    "babel-jest": "27.5.1",
+    "babel-jest": "30.5.2",
     "husky": "^0.14.1",
     "jest": "30.5.2",
     "metro-react-native-babel-preset": "^0.72.3",
