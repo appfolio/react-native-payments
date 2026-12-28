@@ -7,8 +7,6 @@
     "run:ios": "cd examples/native && yarn run:ios",
     "run:web": "cd examples/web && yarn run:web",
     "run:demo": "cd examples/native && yarn run:demo",
-    "lint": "eslint ./lib/js",
-    "lint:fix": "npm run lint -- --fix",
     "test": "jest"
   },
   "homepage": "https://github.com/appfolio/react-native-payments",
@@ -43,15 +41,10 @@
     "validator": "^13.12.0"
   },
   "devDependencies": {
-    "babel-eslint": "^10.1.0",
     "babel-jest": "27.5.1",
-    "metro-react-native-babel-preset": "^0.72.3",
-    "eslint": "^10.13.0",
-    "eslint-config-airbnb-base": "^14.0.0",
-    "eslint-plugin-flowtype": "^4.7.0",
-    "eslint-plugin-import": "^2.17.3",
     "husky": "^0.14.1",
     "jest": "30.5.2",
+    "metro-react-native-babel-preset": "^0.72.3",
     "react-native": "0.74.4",
     "react-test-renderer": "18.1.0"
   },
@@ -63,6 +56,9 @@
     "testPathIgnorePatterns": [
       "/node_modules/",
       "/examples/"
+    ],
+    "transformIgnorePatterns": [
+      "/node_modules/(?!uuid/)"
     ]
   },
   "main": "js/index.js"
