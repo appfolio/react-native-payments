@@ -56,6 +56,9 @@
     "testPathIgnorePatterns": [
       "/node_modules/",
       "/examples/"
+    ],
+    "transformIgnorePatterns": [
+      "/node_modules/(?!uuid/)"
     ]
   },
   "main": "js/index.js"
