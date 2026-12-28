@@ -5,6 +5,11 @@ registries:
     type: npm-registry
     url: https://npm.pkg.github.com
     token: "${{secrets.READ_ONLY_PACKAGES_CCIMU}}"
+  public-npm-packages:
+    type: npm-registry
+    url: https://appfolio.jfrog.io/artifactory/api/npm/appfolio-react-native-payments-npm/
+    jfrog-oidc-provider-name: appfolio-github-oidc
+    audience: jfrog-appfolio
 updates:
 - package-ecosystem: npm
   directory: "/examples/native-next"
